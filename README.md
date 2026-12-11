@@ -1,33 +1,69 @@
 # python-mini-calculator
+🧮 Python Mini Calculator
 
-print("===== MINI CALCULATOR =====")
+About the Project
 
-num1 = float(input("Enter first number: "))
-num2 = float(input("Enter second number: "))
+This is my first Python project. I created a simple mini calculator using Python to perform basic mathematical operations.
 
-print("+  Addition")
-print("-  Subtraction")
-print("*  Multiplication")
-print("/  Division")
+This project helped me understand Python fundamentals and improve my programming skills.
 
-operator = input("Choose operator: ")
+Features
 
-if operator == "+":
-    print("Result:", num1 + num2)
+- Addition (+)
+- Subtraction (-)
+- Multiplication (*)
+- Division (/)
+- Handles division by zero
+- Displays an error for invalid operators
 
-elif operator == "-":
-    print("Result:", num1 - num2)
+Technologies Used
 
-elif operator == "*":
-    print("Result:", num1 * num2)
+- Python 3
 
-elif operator == "/":
-    if num2 != 0:
-        print("Result:", num1 / num2)
-    else:
-        print("Error: Cannot divide by zero")
+Python Concepts Used
 
-else:
-    print("Invalid operator")
+- Variables
+- User Input
+- Data Type Conversion
+- Arithmetic Operators
+- Conditional Statements (if, elif, else)
 
-print("===== THANK YOU =====")
+How to Run the Project
+
+1. Install Python 3 on your computer.
+2. Download the "calculator.py" file.
+3. Open the terminal in the project folder.
+4. Run this command:
+
+python calculator.py
+
+Example Output
+
+===== MINI CALCULATOR =====
+
+Enter first number: 10
+Enter second number: 5
+
+Choose an operation:
++ Addition
+- Subtraction
+* Multiplication
+/ Division
+
+Enter operator: +
+Result: 15.0
+
+===== THANK YOU =====
+
+What I Learned
+
+- How to take input from users.
+- How to use arithmetic operators.
+- How to use if-elif-else statements.
+- How to handle division by zero.
+
+Author
+
+Created by me as part of my Python programming learning journey.
+
+More projects coming soon! 🚀
